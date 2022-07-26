@@ -1,0 +1,3 @@
+BracketToMe is a UWP application built to help me automatically generate NCAA brackets. Every year, I would input all the data for the 64 teams in the tournament into an Excel spreadsheet, simulate the matchup between every two teams, and then manually enter each of those results into an ESPN or CBS Sports bracket. Needless to say, this became very tedious. This app uses the same team data spreadsheet, but generates all the results instantly and allows for tuning of the weights that go into the simulation while viewing those changes live. Here is an example of the 2022 results and weights window:
+
+![BracketToMe screenshot](https://user-images.githubusercontent.com/937969/181108613-bdf96b47-73f0-4cb1-8f7e-7540de0ddc81.jpg)
